@@ -1,1 +1,1 @@
-# i-trust-assignment
+# ai-trust-assignment
